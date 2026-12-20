@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.radar/seen.json
+.radar/last-fetch.json

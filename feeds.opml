@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Personal radar</title>
+    <dateCreated>Sun, 20 Dec 2026 15:58:32 +0000</dateCreated>
+  </head>
+  <body>
+    <outline text="Scientific AI">
+      <outline type="rss" text="arXiv cs.LG" xmlUrl="https://rss.arxiv.org/rss/cs.LG" htmlUrl="https://arxiv.org/list/cs.LG/recent"/>
+      <outline type="rss" text="arXiv stat.ML" xmlUrl="https://rss.arxiv.org/rss/stat.ML" htmlUrl="https://arxiv.org/list/stat.ML/recent"/>
+      <outline type="rss" text="arXiv cs.IT" xmlUrl="https://rss.arxiv.org/rss/cs.IT" htmlUrl="https://arxiv.org/list/cs.IT/recent"/>
+      <outline type="rss" text="arXiv math.OC" xmlUrl="https://rss.arxiv.org/rss/math.OC" htmlUrl="https://arxiv.org/list/math.OC/recent"/>
+      <outline type="rss" text="JMLR" xmlUrl="https://www.jmlr.org/jmlr.xml" htmlUrl="https://www.jmlr.org/"/>
+      <outline type="rss" text="Nature Machine Intelligence" xmlUrl="https://www.nature.com/natmachintell.rss" htmlUrl="https://www.nature.com/natmachintell"/>
+    </outline>
+    <outline text="Security (offense + defense)">
+      <outline type="rss" text="arXiv cs.CR" xmlUrl="https://rss.arxiv.org/rss/cs.CR" htmlUrl="https://arxiv.org/list/cs.CR/recent"/>
+      <outline type="rss" text="Google Project Zero" xmlUrl="https://projectzero.google/feed.xml" htmlUrl="https://projectzero.google/"/>
+      <outline type="rss" text="USENIX" xmlUrl="https://www.usenix.org/rss.xml" htmlUrl="https://www.usenix.org/"/>
+      <outline type="rss" text="CISA Alerts (KEV RSS)" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/alerts.xml" htmlUrl="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"/>
+      <outline type="rss" text="CISA ICS Advisories" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml" htmlUrl="https://www.cisa.gov/ics-advisories"/>
+      <outline type="rss" text="Zero Day Initiative" xmlUrl="https://www.zerodayinitiative.com/rss/published/" htmlUrl="https://www.zerodayinitiative.com/"/>
+      <outline type="rss" text="CERT/CC Vulnerability Notes" xmlUrl="https://www.kb.cert.org/vuls/atomfeed/" htmlUrl="https://www.kb.cert.org/vuls/"/>
+      <outline type="rss" text="Quarkslab" xmlUrl="https://blog.quarkslab.com/feeds/all.atom.xml" htmlUrl="https://blog.quarkslab.com/"/>
+      <outline type="rss" text="NCC Group Research" xmlUrl="https://research.nccgroup.com/feed/" htmlUrl="https://research.nccgroup.com/"/>
+    </outline>
+    <outline text="Cloud security">
+      <outline type="rss" text="AWS Security Blog" xmlUrl="https://aws.amazon.com/blogs/security/feed/" htmlUrl="https://aws.amazon.com/blogs/security/"/>
+      <outline type="rss" text="AWS Security Bulletins" xmlUrl="https://aws.amazon.com/security/security-bulletins/feed/" htmlUrl="https://aws.amazon.com/security/security-bulletins/"/>
+      <outline type="rss" text="AWS What's New" xmlUrl="https://aws.amazon.com/about-aws/whats-new/recent/feed/" htmlUrl="https://aws.amazon.com/new/"/>
+      <outline type="rss" text="Microsoft Security Blog" xmlUrl="https://www.microsoft.com/en-us/security/blog/feed/" htmlUrl="https://www.microsoft.com/en-us/security/blog/"/>
+      <outline type="rss" text="Azure Blog — Security" xmlUrl="https://azure.microsoft.com/en-us/blog/category/security/feed/" htmlUrl="https://azure.microsoft.com/en-us/blog/topics/security/"/>
+      <outline type="rss" text="Azure service updates" xmlUrl="https://www.microsoft.com/releasecommunications/api/v2/azure/rss" htmlUrl="https://azure.microsoft.com/updates"/>
+      <outline type="rss" text="Google Cloud Identity &amp; Security" xmlUrl="https://cloudblog.withgoogle.com/products/identity-security/rss/" htmlUrl="https://cloud.google.com/blog/products/identity-security"/>
+    </outline>
+    <outline text="Networking">
+      <outline type="rss" text="arXiv cs.NI" xmlUrl="https://rss.arxiv.org/rss/cs.NI" htmlUrl="https://arxiv.org/list/cs.NI/recent"/>
+      <outline type="rss" text="IETF new RFCs" xmlUrl="https://datatracker.ietf.org/feed/rfc" htmlUrl="https://datatracker.ietf.org/doc/recent"/>
+    </outline>
+    <outline text="Hardware / firmware RE">
+      <outline type="rss" text="arXiv cs.AR" xmlUrl="https://rss.arxiv.org/rss/cs.AR" htmlUrl="https://arxiv.org/list/cs.AR/recent"/>
+      <outline type="rss" text="arXiv cs.CR" xmlUrl="https://rss.arxiv.org/rss/cs.CR" htmlUrl="https://arxiv.org/list/cs.CR/recent"/>
+    </outline>
+    <outline text="EE / semiconductors">
+      <outline type="rss" text="arXiv eess.SP" xmlUrl="https://rss.arxiv.org/rss/eess.SP" htmlUrl="https://arxiv.org/list/eess.SP/recent"/>
+      <outline type="rss" text="arXiv cs.ET" xmlUrl="https://rss.arxiv.org/rss/cs.ET" htmlUrl="https://arxiv.org/list/cs.ET/recent"/>
+      <outline type="rss" text="arXiv cond-mat.mes-hall" xmlUrl="https://rss.arxiv.org/rss/cond-mat.mes-hall" htmlUrl="https://arxiv.org/list/cond-mat.mes-hall/recent"/>
+      <outline type="rss" text="Nature Electronics" xmlUrl="https://www.nature.com/natelectron.rss" htmlUrl="https://www.nature.com/natelectron"/>
+      <outline type="rss" text="IEEE JSSC TOC" xmlUrl="https://ieeexplore.ieee.org/rss/TOC4.XML" htmlUrl="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4"/>
+      <outline type="rss" text="IEEE Photonics Technology Letters TOC" xmlUrl="https://ieeexplore.ieee.org/rss/TOC68.XML" htmlUrl="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=68"/>
+    </outline>
+    <outline text="Control / robotics">
+      <outline type="rss" text="arXiv eess.SY" xmlUrl="https://rss.arxiv.org/rss/eess.SY" htmlUrl="https://arxiv.org/list/eess.SY/recent"/>
+      <outline type="rss" text="arXiv cs.RO" xmlUrl="https://rss.arxiv.org/rss/cs.RO" htmlUrl="https://arxiv.org/list/cs.RO/recent"/>
+      <outline type="rss" text="arXiv math.OC" xmlUrl="https://rss.arxiv.org/rss/math.OC" htmlUrl="https://arxiv.org/list/math.OC/recent"/>
+      <outline type="rss" text="Science Robotics" xmlUrl="https://www.science.org/action/showFeed?type=etoc&amp;feed=rss&amp;jc=scirobotics" htmlUrl="https://www.science.org/journal/scirobotics"/>
+      <outline type="rss" text="IEEE TAC TOC" xmlUrl="https://ieeexplore.ieee.org/rss/TOC9.XML" htmlUrl="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9"/>
+      <outline type="rss" text="IEEE RA-L TOC" xmlUrl="https://ieeexplore.ieee.org/rss/TOC7083369.XML" htmlUrl="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369"/>
+    </outline>
+    <outline text="Optics / photonics">
+      <outline type="rss" text="arXiv physics.optics" xmlUrl="https://rss.arxiv.org/rss/physics.optics" htmlUrl="https://arxiv.org/list/physics.optics/recent"/>
+      <outline type="rss" text="Nature Photonics" xmlUrl="https://www.nature.com/nphoton.rss" htmlUrl="https://www.nature.com/nphoton"/>
+      <outline type="rss" text="Optics Express" xmlUrl="https://opg.optica.org/rss/opex_feed.xml" htmlUrl="https://opg.optica.org/oe/"/>
+    </outline>
+    <outline text="Materials / mechanical">
+      <outline type="rss" text="arXiv cond-mat.mtrl-sci" xmlUrl="https://rss.arxiv.org/rss/cond-mat.mtrl-sci" htmlUrl="https://arxiv.org/list/cond-mat.mtrl-sci/recent"/>
+      <outline type="rss" text="Nature Materials" xmlUrl="https://www.nature.com/nmat.rss" htmlUrl="https://www.nature.com/nmat"/>
+      <outline type="rss" text="Advanced Materials" xmlUrl="https://onlinelibrary.wiley.com/rss/journal/10.1002/(ISSN)1521-4095" htmlUrl="https://onlinelibrary.wiley.com/journal/15214095"/>
+    </outline>
+  </body>
+</opml>

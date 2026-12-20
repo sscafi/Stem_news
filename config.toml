@@ -1,0 +1,389 @@
+# Single source of truth for the radar.
+# Edit this file to grow the shop. Then run: python radar.py opml
+# (and python radar.py fetch to pull into inbox/)
+
+[profile]
+# Change these when you pick a home. Other clouds stay in OPML as watch-only.
+cloud_home = "aws"
+hardware_first_target = "mcu-kits"
+
+[fetch]
+arxiv_max = 12
+rss_max = 8
+boosted_per_track = 8
+unboosted_per_track = 3
+timeout_seconds = 25
+arxiv_pause_seconds = 3.1
+user_agent = "PersonalRadar/1.0 (local research digest; +https://arxiv.org/help/api)"
+
+[filters]
+# Drop product-hype, not science. Keep this list short.
+ignore = [
+  "chatgpt plugin",
+  "wraps gpt",
+  "langchain",
+  "prompt engineering for business",
+]
+# Boost items that hit your actual stack.
+boost = [
+  "firmware",
+  "bootloader",
+  "jtag",
+  "swd",
+  "uart",
+  "side channel",
+  "glitch",
+  "fault injection",
+  "hardware trojan",
+  "isolation",
+  "confidential compute",
+  "tee",
+  "sgx",
+  "iam",
+  "vpc",
+  "trust boundary",
+  "rowhammer",
+  "spectre",
+  "microarchitectural",
+  "generalization",
+  "pac-bayes",
+  "causality",
+  "interpretability",
+  "lyapunov",
+  "observability",
+  "kalman",
+  "photonic",
+  "silicon photonics",
+  "finfet",
+  "gate-all-around",
+  "neural operator",
+  "world model",
+  "inverse design",
+  "malware",
+  "reverse engineer",
+  "binary analysis",
+  "secure boot",
+]
+
+# ---------------------------------------------------------------------------
+# Tracks. Each has arXiv categories (live daily) and RSS feeds.
+# fetch=false means OPML-only (too noisy for the weekly inbox).
+# ---------------------------------------------------------------------------
+
+[[tracks]]
+id = "scientific-ai"
+title = "Scientific AI"
+why = "Foundations, frontier science, and 2026 machinery — not model-name chasing."
+arxiv = ["cs.LG", "stat.ML", "cs.IT", "math.OC"]
+keywords = [
+  "generalization",
+  "optimization",
+  "theory",
+  "causality",
+  "interpretability",
+  "diffusion",
+  "reinforcement",
+  "scaling",
+  "operator",
+  "physics-informed",
+]
+
+[[tracks.feeds]]
+name = "JMLR"
+url = "https://www.jmlr.org/jmlr.xml"
+home = "https://www.jmlr.org/"
+
+[[tracks.feeds]]
+name = "Nature Machine Intelligence"
+url = "https://www.nature.com/natmachintell.rss"
+home = "https://www.nature.com/natmachintell"
+fetch = false
+
+[[tracks]]
+id = "security"
+title = "Security (offense + defense)"
+why = "New attacker models, primitives, and exploited classes — not CVE firehoses."
+arxiv = ["cs.CR"]
+keywords = [
+  "exploit",
+  "vulnerability",
+  "cryptograph",
+  "malware",
+  "sandbox",
+  "isolation",
+  "firmware",
+  "protocol",
+  "authentication",
+  "side-channel",
+]
+
+[[tracks.feeds]]
+name = "Google Project Zero"
+url = "https://projectzero.google/feed.xml"
+home = "https://projectzero.google/"
+
+[[tracks.feeds]]
+name = "USENIX"
+url = "https://www.usenix.org/rss.xml"
+home = "https://www.usenix.org/"
+
+[[tracks.feeds]]
+name = "CISA KEV catalog"
+url = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+home = "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+kind = "kev-json"
+opml = false
+
+[[tracks.feeds]]
+name = "CISA Alerts (KEV RSS)"
+url = "https://www.cisa.gov/cybersecurity-advisories/alerts.xml"
+home = "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+fetch = false
+
+[[tracks.feeds]]
+name = "CISA ICS Advisories"
+url = "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml"
+home = "https://www.cisa.gov/ics-advisories"
+fetch = false
+
+[[tracks.feeds]]
+name = "Zero Day Initiative"
+url = "https://www.zerodayinitiative.com/rss/published/"
+home = "https://www.zerodayinitiative.com/"
+
+[[tracks.feeds]]
+name = "CERT/CC Vulnerability Notes"
+url = "https://www.kb.cert.org/vuls/atomfeed/"
+home = "https://www.kb.cert.org/vuls/"
+
+[[tracks.feeds]]
+name = "Quarkslab"
+url = "https://blog.quarkslab.com/feeds/all.atom.xml"
+home = "https://blog.quarkslab.com/"
+
+[[tracks.feeds]]
+name = "NCC Group Research"
+url = "https://research.nccgroup.com/feed/"
+home = "https://research.nccgroup.com/"
+fetch = false
+
+[[tracks]]
+id = "cloud"
+title = "Cloud security"
+why = "Identity, isolation, supply chain, confidential compute. SC-900 is vocabulary; this is engineering."
+arxiv = []
+keywords = [
+  "iam",
+  "identity",
+  "isolation",
+  "kms",
+  "confidential",
+  "enclave",
+  "vpc",
+  "zero trust",
+  "supply chain",
+  "logging",
+  "security",
+]
+
+[[tracks.feeds]]
+name = "AWS Security Blog"
+url = "https://aws.amazon.com/blogs/security/feed/"
+home = "https://aws.amazon.com/blogs/security/"
+
+[[tracks.feeds]]
+name = "AWS Security Bulletins"
+url = "https://aws.amazon.com/security/security-bulletins/feed/"
+home = "https://aws.amazon.com/security/security-bulletins/"
+
+[[tracks.feeds]]
+name = "AWS What's New"
+url = "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+home = "https://aws.amazon.com/new/"
+fetch = false
+noisy = true
+
+[[tracks.feeds]]
+name = "Microsoft Security Blog"
+url = "https://www.microsoft.com/en-us/security/blog/feed/"
+home = "https://www.microsoft.com/en-us/security/blog/"
+
+[[tracks.feeds]]
+name = "Azure Blog — Security"
+url = "https://azure.microsoft.com/en-us/blog/category/security/feed/"
+home = "https://azure.microsoft.com/en-us/blog/topics/security/"
+
+[[tracks.feeds]]
+name = "Azure service updates"
+url = "https://www.microsoft.com/releasecommunications/api/v2/azure/rss"
+home = "https://azure.microsoft.com/updates"
+fetch = false
+noisy = true
+
+[[tracks.feeds]]
+name = "Google Cloud Identity & Security"
+url = "https://cloudblog.withgoogle.com/products/identity-security/rss/"
+home = "https://cloud.google.com/blog/products/identity-security"
+
+[[tracks]]
+id = "networking"
+title = "Networking"
+why = "CCNA is the map. RFCs and operator talks are the territory."
+arxiv = ["cs.NI"]
+keywords = [
+  "tcp",
+  "bgp",
+  "routing",
+  "congestion",
+  "quic",
+  "dns",
+  "wireless",
+  "5g",
+  "sdn",
+]
+
+[[tracks.feeds]]
+name = "IETF new RFCs"
+url = "https://datatracker.ietf.org/feed/rfc"
+home = "https://datatracker.ietf.org/doc/recent"
+
+[[tracks]]
+id = "hardware-re"
+title = "Hardware / firmware RE"
+why = "Board-level: power, debug, buses, dump, Ghidra. Your kits are the other half of this track."
+arxiv = ["cs.AR", "cs.CR"]
+keywords = [
+  "firmware",
+  "bootrom",
+  "jtag",
+  "debug",
+  "fpga",
+  "microcontroller",
+  "instruction set",
+  "microarchitecture",
+  "secure boot",
+  "trusted",
+]
+
+[[tracks]]
+id = "ee-semiconductors"
+title = "EE / semiconductors"
+why = "Devices and circuits that change what you can probe, dump, or design."
+arxiv = ["eess.SP", "cs.ET", "cond-mat.mes-hall"]
+keywords = [
+  "cmos",
+  "transistor",
+  "analog",
+  "adc",
+  "rf",
+  "mmwave",
+  "gan",
+  "packaging",
+  "interconnect",
+  "circuit",
+]
+
+[[tracks.feeds]]
+name = "Nature Electronics"
+url = "https://www.nature.com/natelectron.rss"
+home = "https://www.nature.com/natelectron"
+fetch = false
+
+[[tracks.feeds]]
+name = "IEEE JSSC TOC"
+url = "https://ieeexplore.ieee.org/rss/TOC4.XML"
+home = "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4"
+
+[[tracks.feeds]]
+name = "IEEE Photonics Technology Letters TOC"
+url = "https://ieeexplore.ieee.org/rss/TOC68.XML"
+home = "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=68"
+
+[[tracks]]
+id = "control-robotics"
+title = "Control / robotics"
+why = "Controllers, estimation, contact. Ties firmware to the physical plant."
+arxiv = ["eess.SY", "cs.RO", "math.OC"]
+keywords = [
+  "control",
+  "lyapunov",
+  "mpc",
+  "observer",
+  "kalman",
+  "stability",
+  "robot",
+  "manipulation",
+  "slam",
+]
+
+[[tracks.feeds]]
+name = "Science Robotics"
+url = "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=scirobotics"
+home = "https://www.science.org/journal/scirobotics"
+
+[[tracks.feeds]]
+name = "IEEE TAC TOC"
+url = "https://ieeexplore.ieee.org/rss/TOC9.XML"
+home = "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9"
+
+[[tracks.feeds]]
+name = "IEEE RA-L TOC"
+url = "https://ieeexplore.ieee.org/rss/TOC7083369.XML"
+home = "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369"
+
+[[tracks]]
+id = "photonics"
+title = "Optics / photonics"
+why = "Sensing, interconnects, and compute that will show up on boards and in datacenters."
+arxiv = ["physics.optics"]
+keywords = [
+  "photonic",
+  "silicon photonics",
+  "lidar",
+  "laser",
+  "waveguide",
+  "modulator",
+  "detector",
+  "integrated optics",
+]
+
+[[tracks.feeds]]
+name = "Nature Photonics"
+url = "https://www.nature.com/nphoton.rss"
+home = "https://www.nature.com/nphoton"
+fetch = false
+
+[[tracks.feeds]]
+name = "Optics Express"
+url = "https://opg.optica.org/rss/opex_feed.xml"
+home = "https://opg.optica.org/oe/"
+
+[[tracks]]
+id = "materials-mechanical"
+title = "Materials / mechanical"
+why = "Alert-level only until a paper hits packaging, robotics, photonics, or semiconductors."
+arxiv = ["cond-mat.mtrl-sci"]
+keywords = [
+  "wide-bandgap",
+  "2d material",
+  "thermal",
+  "packaging",
+  "solder",
+  "composite",
+  "actuator",
+  "mechanism",
+  "additive manufacturing",
+]
+
+[[tracks.feeds]]
+name = "Nature Materials"
+url = "https://www.nature.com/nmat.rss"
+home = "https://www.nature.com/nmat"
+fetch = false
+
+[[tracks.feeds]]
+name = "Advanced Materials"
+url = "https://onlinelibrary.wiley.com/rss/journal/10.1002/(ISSN)1521-4095"
+home = "https://onlinelibrary.wiley.com/journal/15214095"
+fetch = false
+noisy = true

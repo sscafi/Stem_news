@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "Decentralized Convex Finite-Sum Optimization with Better Smoothness Dependence",
+      "url": "http://jmlr.org/papers/v27/26-0921.html",
+      "source": "JMLR",
+      "track": "scientific-ai",
+      "published": "2026",
+      "summary": "This paper studies decentralized optimization problem, where the local function on each node is an average of a finite set of convex smooth functions with a convex but possibly nonsmooth regularizer. We propose an efficient stochastic variance reduced first-order proximal method that allows different nodes to establish their stochastic local gradient estimators with different mini-batch sizes per iteration. For the strongly convex objective, we prove our methods enjoy the sharper upper complexity bounds that depend on the global condition numbers, tightening the previous results that only rely on the local ones. We further extend our idea to solve the general convex problem, also achieving the tighter upper complexity bounds that depend on the global smoothness parameters. Moreover, we per",
+      "score": 3
+    },
+    {
+      "title": "Enhancing Causal Effect Estimation with Diffusion-Generated Data",
+      "url": "http://jmlr.org/papers/v27/25-0717.html",
+      "source": "JMLR",
+      "track": "scientific-ai",
+      "published": "2026",
+      "summary": "Estimating causal effects from observational data is challenging due to missing counterfactual outcomes and the potential presence of unmeasured confounding. We propose Augmented Causal Effect Estimation (ACEE), a proxy-assisted framework that leverages conditional diffusion models to generate synthetic counterfactual outcomes for causal effect estimation. ACEE represents latent confounding through estimable proxy variables learned from the observed data and introduces a proxy sufficiency condition under which treatment effects are identified by conditioning on observed covariates and these proxies, thereby relaxing classical ignorability without requiring valid instrumental variables. In the binary treatment setting, ACEE estimates potential-outcome response functions by Monte Carlo avera",
+      "score": 3
+    },
+    {
+      "title": "Error Bounds and Optimal Schedules for Masked Diffusions with Factorized Approximations",
+      "url": "http://jmlr.org/papers/v27/25-2766.html",
+      "source": "JMLR",
+      "track": "scientific-ai",
+      "published": "2026",
+      "summary": "Recently proposed generative models for discrete data, such as Masked Diffusion Models (MDMs), exploit conditional independence approximations to reduce the computational cost of popular Auto-Regressive Models (ARMs), at the price of some bias in the sampling distribution. We study the resulting computation-vs-accuracy trade-off, providing general error bounds (in relative entropy) that depend only on the average number of tokens generated per iteration and are independent of the data dimensionality (i.e.\\ sequence length), thus supporting the empirical success of MDMs. We then investigate the gain obtained by using non-constant schedule sizes (i.e.\\ varying the number of unmasked tokens during the generation process) and identify the optimal schedule as a function of a so-called informati",
+      "score": 3
+    },
+    {
+      "title": "PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation",
+      "url": "http://jmlr.org/papers/v27/25-3154.html",
+      "source": "JMLR",
+      "track": "scientific-ai",
+      "published": "2026",
+      "summary": "Physically meaningful representations are essential for Earth Observation (EO), yet existing physical models are often simplified and incomplete, leading to discrepancies between simulation and observations that hinder reliable forward model inversion. Common approaches to EO inversion either ignored this incompleteness or relied on case-specific preprocessing. Recent methods use physics-informed autoencoders but depend on auxiliary variables that are difficult to interpret and multiple regularizers that are difficult to balance. We propose Physics-Informed Low-Rank Augmentation (PILA), a framework that augments incomplete physical models using a learnable low-rank residual to improve flexibility, while remaining close to governing physics. We evaluate PILA on two EO inverse problems invol",
+      "score": 3
+    },
+    {
+      "title": "Probably Approximately Correct Federated Learning",
+      "url": "http://jmlr.org/papers/v27/24-1799.html",
+      "source": "JMLR",
+      "track": "scientific-ai",
+      "published": "2026",
+      "summary": "Federated learning (FL) is a decentralized learning framework that prioritizes privacy, utility, and efficiency. Determining how to balance these three objectives is important for reliable federated learning. Can the trade-off be formulated as a multi-objective optimization problem to minimize utility loss and training cost while limiting privacy leakage? Exploring the Pareto frontier can require many evaluations. We introduce FedPAC, a framework that uses probably approximately correct (PAC) learning to study this trade-off in terms of sample complexity. For a fixed protection mechanism, step size, and distortion budget, we formulate the choice of a client's sample size as a single-objective optimization problem. We bound the expected reconstruction fidelity of a specified attack on a sin",
+      "score": 3
+    },
+    {
+      "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+      "url": "https://arxiv.org/abs/2612.28897v1",
+      "source": "arXiv stat.ML",
+      "track": "scientific-ai",
+      "published": "2026-12-17T15:15:53Z",
+      "summary": "Self-supervised visual encoders like DINOv3 and V-JEPA 2.1 produce strong semantic representations on natural images and video, yet are a poor fit for user session recordings of web interfaces, where semantic content is sparse against flat backgrounds and visual changes are aperiodic and driven by actions. This limits their downstream use in multimodal LLMs that have to reason over long web recordings to understand user experience (UX). We introduce UX-JEPA, a self-supervised visual encoder trained on large-scale user web session recordings and webpage snapshots that learns dense spatio-temporal features aligned with web interfaces. UX-JEPA adapts joint-embedding predictive architectures through (a) a Dense Prototype-Predictive Loss replacing smooth L1 regression in which flat backgrounds ",
+      "score": 2
+    },
+    {
+      "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold",
+      "url": "https://arxiv.org/abs/2612.29319v1",
+      "source": "arXiv stat.ML",
+      "track": "scientific-ai",
+      "published": "2026-12-17T18:21:47Z",
+      "summary": "Posterior sampling is a natural framework for quantifying uncertainty in Bayesian hierarchical models when latent variables cannot be reliably estimated. We study posterior sampling in Gaussian mixture models (GMMs). GMMs exhibit a particularly strong contrast between estimation and posterior sampling. Even weak clustering (recovering latent labels) is provably impossible at low signal-to-noise ratios $σ^{-1} \\ll 1$, whereas posterior sampling is always information-theoretically well-defined (albeit with a naïve runtime of $\\exp(Ω(n))$, where $n$ is the sample size). We design a polynomial-time algorithm for sampling from the posterior distribution of a GMM over $\\mathbb{R}^d$ with $k = o(d)$ components, each with an i.i.d.\\ mean $\\sim \\mathcal{N}(\\mathbf{0}_d, \\frac 1 d \\mathbf{I}_d)$ and",
+      "score": 0
+    },
+    {
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "url": "https://arxiv.org/abs/2612.29390v1",
+      "source": "arXiv cs.LG",
+      "track": "scientific-ai",
+      "published": "2026-12-17T18:50:32Z",
+      "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 initial 7B/8B runs; 8/8 on a 48 GB A40), multiplying median session latency by at least $20.8$-$35.4\\times$ where reached and uncached prefill tokens by $9.5$-$25.9\\times$. Spreading those 200 sessions over 10 or 30 minutes still collapsed throughput across A100 and A40 runs, and on 4-GPU TP4 32B all 8 surge runs lost hits (5 meeting its queue-growth rule), whereas baselines kept hits. In an FCFS/LRU",
+      "score": 0
+    },
+    {
+      "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+      "url": "https://arxiv.org/abs/2612.29377v1",
+      "source": "arXiv stat.ML",
+      "track": "scientific-ai",
+      "published": "2026-12-17T18:48:02Z",
+      "summary": "Kuhn-Tucker demand models, such as the multiple discrete-continuous extreme value (MDCEV) model, require the analyst to fix the baseline utility a priori, and a misspecification carries over to predicted demand, corners, elasticities and welfare. This paper proposes the discrete-continuous choice neural network (DCC-NN), which adds a neural network shared across goods to the baseline utility of the MDCEV and keeps its likelihood, error term and budget constraint, hence its corner probabilities and compensating variation, so that it nests the MDCEV. It is compared with the MDCEV on eight synthetic datasets and three observed datasets (UK time use, Canadian recreation and Chilean food expenditure), each with a pseudo-synthetic twin. Where only the baseline utility of the MDCEV is misspecifie",
+      "score": 0
+    },
+    {
+      "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+      "source": "Zero Day Initiative",
+      "track": "security",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132551.",
+      "score": 6
+    },
+    {
+      "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+      "source": "Zero Day Initiative",
+      "track": "security",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132552.",
+      "score": 6
+    },
+    {
+      "title": "CVE-2026-146857: Mitel MiCollab SQL Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "source": "CISA KEV catalog",
+      "track": "security",
+      "published": "2026-12-18",
+      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "score": 3
+    },
+    {
+      "title": "CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "source": "CISA KEV catalog",
+      "track": "security",
+      "published": "2026-12-18",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "score": 3
+    },
+    {
+      "title": "CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "source": "CISA KEV catalog",
+      "track": "security",
+      "published": "2026-12-18",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "score": 3
+    },
+    {
+      "title": "CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "source": "CISA KEV catalog",
+      "track": "security",
+      "published": "2026-12-18",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "score": 3
+    },
+    {
+      "title": "CVE-2026-146888: Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "source": "CISA KEV catalog",
+      "track": "security",
+      "published": "2026-12-18",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "score": 3
+    },
+    {
+      "title": "CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "source": "CISA KEV catalog",
+      "track": "security",
+      "published": "2026-12-18",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "score": 3
+    },
+    {
+      "title": "Bless Me, for I Have OSINT: A Multi-Source Data Set of Bilingual Cybersecurity News Articles with LLM-Extracted Named Entities",
+      "url": "https://arxiv.org/abs/2612.28960v1",
+      "source": "arXiv cs.CR",
+      "track": "security",
+      "published": "2026-12-17T15:44:08Z",
+      "summary": "Open-Source Intelligence (OSINT) provides valuable insights for cybersecurity analysis, but the growing volume of data, redundant information, and complex domain-specific content make manual processing time-consuming and error-prone. Recent advances in Natural Language Processing (NLP) offer promising approaches to address these challenges, in particular, through automated information extraction, grouping, and summarization of the largely unstructured textual data. However, research in this area is constrained by the limited availability of suitable public data sets, particularly those covering diverse data sources and extended observation periods. To address this gap, we introduce AIT OSINT 2025, a publicly available data set comprising 55,746 German- and English-language news articles co",
+      "score": 0
+    },
+    {
+      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+      "url": "https://arxiv.org/abs/2612.29063v1",
+      "source": "arXiv cs.CR",
+      "track": "security",
+      "published": "2026-12-17T16:22:08Z",
+      "summary": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis and struggle to verify whether modelling, solving and verification artifacts jointly support a conclusion. We present CryptoBench-SC, a verifiable execution-based benchmark for evaluating agents in symmetric cryptanalysis. We extract analysis problems from public papers, supplementary materials and authors' source code. Through constrained instantiation and self-contained reformulation, we construct 170 tasks with explicit boundaries and establish reference conclusions and task-specific v",
+      "score": 0
+    },
+    {
+      "title": "ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.28856v1",
+      "source": "arXiv cs.CR",
+      "track": "security",
+      "published": "2026-12-17T14:57:20Z",
+      "summary": "Verifying whether plain text originated from a specific large language model (LLM) faces a conflict between public auditability and key secrecy: publishing a symmetric key lets adversaries scrub or spoof watermarks, whereas private detection forces courts to trust unverified provider claims. Recent zero-knowledge watermark detectors prove execution against one committed static key, leaving a Stealing---Grinding---Repudiation Trilemma unresolved. Static keys leak token-frequency shifts across public traffic, letting multi-query watermark stealing forge text at 100.0% success under the provider's commitment. Rotating unbound per-response nonces blocks API stealing, but lets a dishonest provider grind nonces in milliseconds to falsely claim 99.995% of human texts while blowing up exoneration ",
+      "score": 0
+    },
+    {
+      "title": "Advancing hardware security with open-source Integrated HSM technology",
+      "url": "https://azure.microsoft.com/en-us/blog/advancing-hardware-security-with-open-source-integrated-hsm-technology/",
+      "source": "Azure Blog — Security",
+      "track": "cloud",
+      "published": "Tue, 13 Oct 2026 16:15:00 +0000",
+      "summary": "Explore how Microsoft is advancing hardware security through open-source Integrated HSM technology, collaboration, and cryptographic key protection. The post Advancing hardware security with open-source Integrated HSM technology appeared first on Microsoft Azure Blog .",
+      "score": 3
+    },
+    {
+      "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
+      "source": "Google Cloud Identity & Security",
+      "track": "cloud",
+      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "summary": "Welcome to the first Cloud CISO Perspectives for December 2026. Today, Jeanette Manfra shares her guidance for CISOs who want to engineer systemic resilience for their organizations. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to receive the email version, you can subscribe here . aside_block ), ('btn_text', 'Visit the hub'), ('href', 'https://cloud.google.com/solutions/security/board-of-directors?utm_source=cgc-site&utm_medium=et&utm_campaign=FY26-Q2-GLOBAL-GCP39634-email-dl-dgcsm-CISOP-NL-177159&utm_content=-&utm_term=-'), ('image', None)])]> The CISO’s role in focusing on preparedness, not panic By Jeanette Manfra, VP, Global Risk and Compliance, Google Cloud Jeanette Manf",
+      "score": 3
+    },
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "source": "Microsoft Security Blog",
+      "track": "cloud",
+      "published": "Fri, 11 Dec 2026 21:40:18 +0000",
+      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+      "score": 3
+    },
+    {
+      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+      "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+      "source": "Google Cloud Identity & Security",
+      "track": "cloud",
+      "published": "Fri, 18 Dec 2026 20:30:00 +0000",
+      "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational, proactive security. When software iterates in near-real time and agents execute business logic autonomously, legacy security playbooks collapse, leaving organizations to face compounding structural risks and machine-speed attacks. When systems and networks are secure by design, cybersecurity can grow from a supporting function of innovation to a critical vertical that drives enterprise transformation. To support cybersecurity and business innovation, Google Cloud launched the Cyber Motion cohort to work closely with 10 eme",
+      "score": 3
+    },
+    {
+      "title": "Practical steps to harden your cloud against machine-speed account takeover",
+      "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+      "source": "Google Cloud Identity & Security",
+      "track": "cloud",
+      "published": "Fri, 11 Dec 2026 18:20:00 +0000",
+      "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise environments across all major cloud and SaaS providers, according to Mandiant investigations. Identity compromise underpinned 83% of cloud and SaaS intrusions . In LLMJacking campaigns , financially-motivated actors hijack cloud credentials, API keys, and billing accounts to resell frontier AI compute, generating six-figure charges in hours. Autonomous, agentic offensive frameworks such as ARTEX, Hexstrike, and CAIRN are compressing reconnaissance, exploitation, and credential harvesting from days into minutes. The good n",
+      "score": 3
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "source": "Azure Blog — Security",
+      "track": "cloud",
+      "published": "Fri, 18 Dec 2026 17:00:25 +0000",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure Blog .",
+      "score": 3
+    },
+    {
+      "title": "The best of Cyber Defense Summit 2026, now on demand",
+      "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+      "source": "Google Cloud Identity & Security",
+      "track": "cloud",
+      "published": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly share observations, engage in strategic discussions on defense architectures, and participate in interactive labs. “Alerts are isolated signals. When you think about real protection, you need to think about the full attack narrative — continuous, real-time threat detection across multiple cloud workloads. We will not be able to patch our way out of this,” said Sandra Joyce, VP, Google Threat Intelligence, during her keynote. Breakout sessi",
+      "score": 3
+    },
+    {
+      "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+      "source": "AWS Security Bulletins",
+      "track": "cloud",
+      "published": "Fri, 11 Dec 2026 21:56:26 +0000",
+      "summary": "Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted. s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of their resent packets is lost. By default, s2n-quic servers do not send retry packets but can be configured to do so. Builds without the FIPS TLS provider feature are not affected. Refer to the article for the most up-to-date and complete information.",
+      "score": 0
+    },
+    {
+      "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+      "source": "AWS Security Bulletins",
+      "track": "cloud",
+      "published": "Fri, 11 Dec 2026 21:56:36 +0000",
+      "summary": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint. Impacted versions: Refer to the article for the most up-to-date and complete information.",
+      "score": 0
+    },
+    {
+      "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+      "source": "AWS Security Bulletins",
+      "track": "cloud",
+      "published": "Mon, 14 Dec 2026 17:54:16 +0000",
+      "summary": "Bulletin ID: 2026-215-AWS Publication Date: 12/14/2026 09:30 AM PST Description: We are aware of CVE-2026-150272, an issue in the AWS-ApplyChefRecipes document in AWS Systems Manager when it runs with Chef Client 11 or 12. During an active document run, Chef local mode starts a local server without authentication, which might allow a local user on the managed instance to run code as root. Linux and Windows instances are affected. Impacted versions: Chef Client 12 prior to 2026-11-03; Chef Client 11 (all versions) Refer to the article for the most up-to-date and complete information.",
+      "score": 0
+    },
+    {
+      "title": "AXN: an agent interconnection and exchange network architecture",
+      "url": "https://arxiv.org/abs/2612.28070v1",
+      "source": "arXiv cs.NI",
+      "track": "networking",
+      "published": "2026-12-17T07:13:12Z",
+      "summary": "To address protocol heterogeneity, limited cross-domain collaboration, and insufficient service assurance in heterogeneous agent interconnection, an agent interconnection and exchange network (AXN) architecture was proposed. First, representa-tive agent communication protocols, including Model Context Protocol (MCP) and Agent2Agent (A2A), as well as agent interconnection technologies were reviewed, and the major challenges were analyzed. Second, AXN architecture comprising the Agent eXchange Platform (AXP), Agent eXchange Gateway (AXG), and deterministic network infrastructure was de-signed, and the key technologies of the agent interconnection and exchange network were systematically analyzed. Finally, a prototype system was developed to verify the key functions and performance of the AXN",
+      "score": 0
+    },
+    {
+      "title": "Characterizing Communication in Distributed Large Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.27520v1",
+      "source": "arXiv cs.NI",
+      "track": "networking",
+      "published": "2026-12-16T20:50:26Z",
+      "summary": "As the balance of artificial intelligence workloads shifts from training toward inference, understanding the communication demands of distributed model serving has become crucial. Large language models (LLMs) are commonly deployed across multi-GPU serving systems, where the model architecture and parallelization strategy determine the communication demand. However, distributed inference deployments are relatively recent and often proprietary, limiting access to communication traces and leaving their networking characteristics less understood. This paper characterizes the communication footprint of aggregated and disaggregated LLM inference across large models on NVIDIA A100 and B200 GPUs. We provide three key analyses: (i) how prefill dominates collective communication volume while decode ",
+      "score": 0
+    },
+    {
+      "title": "TC-Next: Implement Profiles for a Plug-and-Play ISO 11783 Task Controller",
+      "url": "https://arxiv.org/abs/2612.27617v1",
+      "source": "arXiv cs.NI",
+      "track": "networking",
+      "published": "2026-12-16T22:41:54Z",
+      "summary": "The Task Controller (TC) of ISO 11783 is used worldwide for prescription maps, section control and documentation, but implements and TCs of different makes still need plugfests, bilateral tests and copied device descriptions to work together. The cause is architectural, because the device descriptor object pool (DDOP) is free in structure and content, and the conformance test cannot check either. An open dictionary was chosen for maintainability in 1993, typing was removed around 2003 and specification by example followed in 2015; therefore, detail fixes cannot converge. Autonomous machines remove the operator who compensates today, which turns incompatibility into a safety and liability risk. The proposed TC-Next types the device description with one Base profile, flat Implement profiles ",
+      "score": 0
+    },
+    {
+      "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
+      "url": "https://arxiv.org/abs/2612.27603v1",
+      "source": "arXiv cs.AR",
+      "track": "hardware-re",
+      "published": "2026-12-16T22:29:21Z",
+      "summary": "We present HD-ViT and ChainCIM, a neuro-symbolic vision model and a fused RRAM-eDRAM compute-in-memory (CIM) architecture that are co-designed for few-shot edge learning and inference. From the algorithm perspective, HD-ViT couples a pretrained vision transformer with a hierarchical holographic reduced representation (HRR) side memory, which binds features from several backbone depths and aggregates the resulting support representations into one prototype per class. Under a controlled comparison on CIFAR-100, CUB-200, and Omniglot, it improves session-averaged accuracy over both final-layer linear and HRR heads across all 15 backbone-dataset settings. Tighter neural-symbolic coupling and compression via DFT/iDFT binding, Kronecker-factorized weights, and vector-quantized (VQ) attention exp",
+      "score": 0
+    },
+    {
+      "title": "Leveraging Collective Communication to Relieve Straggler Situation in Hybrid Parallel LLM Training",
+      "url": "https://arxiv.org/abs/2612.27662v1",
+      "source": "arXiv cs.AR",
+      "track": "hardware-re",
+      "published": "2026-12-16T23:52:45Z",
+      "summary": "Graphics Processing Units (GPUs) are the most popular hardware accelerators for artificial intelligence (AI) training today. As AI models and their training datasets have grown significantly in size and are no longer suitable for training on a single GPU, distributed training has become the standard. In distributed training, a model is sharded across multiple GPUs using one or more parallelism paradigms, such as data, tensor, pipeline, and sequence parallelism. During distributed training, GPUs periodically communicate and synchronize their execution states and data. A hybrid tensor- and sequence-parallelism approach requires multiple collective communication operations, such as AllReduce (AR), ReduceScatter (RS), and AllGather (AG). Since effective bandwidth is often the top priority, ban",
+      "score": 0
+    },
+    {
+      "title": "NeuroEdge SoC: Characterizing Latency--Resource Trade-offs of HW/SW Partitioning in a CNN-Based EEG Seizure Detector",
+      "url": "https://arxiv.org/abs/2612.27976v1",
+      "source": "arXiv cs.AR",
+      "track": "hardware-re",
+      "published": "2026-12-17T05:56:29Z",
+      "summary": "Continuous seizure detection needs one decision per second from multichannel EEG, so data movement and duty cycle matter as much as arithmetic throughput. We present NeuroEdge SoC, a MicroBlaze-based system on a Spartan-7 XC7S50 (Real Digital Urbana board) that runs a 17,814-parameter squeeze-and-excitation CNN on 18-channel EEG, and use it to characterize how the hardware/software (HW/SW) boundary trades latency against resources. Because the short-time Fourier transform is a strided convolution, one 16-lane shared convolution engine (SCE) in SystemVerilog serves both the spectral front end and the CNN. Four partitions (C0-C3) run on one bitstream at 100 MHz. On the board, the median decision latency falls from 1,218.0 ms (all software) to 540.8 ms (2.25x), with alarms identical to the so",
+      "score": 0
+    },
+    {
+      "title": "Efficient Symbolic Execution of Dynamic and Static Quantum Circuits in the Phase Domain",
+      "url": "https://arxiv.org/abs/2612.28728v1",
+      "source": "arXiv cs.ET",
+      "track": "ee-semiconductors",
+      "published": "2026-12-17T14:07:22Z",
+      "summary": "In recent years, quantum hardware and algorithms are continuously increasing in complexity, possibly involving hundreds of qubits, or even interweaving quantum and classic states in dynamic circuits. For modern quantum systems, relying on an intuitive understanding or exhaustive testing of the complete state space is not sufficient to ensure that the system's observed behavior is as desired. Towards an efficient and complete verification, symbolic methods are a promising approach, but their current application to quantum circuits, and especially dynamic ones, is limited. We propose a framework for the symbolic execution of static and dynamic quantum circuits targeting the phase domain. Our framework is based on symbolic representations of states in computational basis or phase domain, as w",
+      "score": 0
+    },
+    {
+      "title": "Tractable Analysis of Timing-Aware Cooperative Transmission in LEO Direct-to-Handset Systems",
+      "url": "https://arxiv.org/abs/2612.28345v1",
+      "source": "arXiv eess.SP",
+      "track": "ee-semiconductors",
+      "published": "2026-12-17T10:26:42Z",
+      "summary": "Multi-satellite cooperative downlink transmission is essential for broadband direct-to-handset (D2H) services in low Earth orbit (LEO) networks. However, large propagation-delay differences across satellites can push cooperative signals outside the cyclic prefix (CP) of an orthogonal frequency-division multiplexing (OFDM) symbol, causing asynchronous interference. This paper addresses this challenge by developing a stochastic-geometry framework that embeds the OFDM CP constraint into multi-LEO cooperative downlink transmission. We propose a timing-aware $K$-nearest cooperative transmission scheme that admits only satellites whose residual delays fit within the CP. Based on this scheme, we derive both exact and tractable characterizations of the signal-to-interference-plus-noise ratio (SINR",
+      "score": 0
+    },
+    {
+      "title": "Waveform Selection for Terahertz-Band UAV-to-UAV Integrated Sensing and Communications: A Comparative Study",
+      "url": "https://arxiv.org/abs/2612.28256v1",
+      "source": "arXiv eess.SP",
+      "track": "ee-semiconductors",
+      "published": "2026-12-17T09:31:00Z",
+      "summary": "The selection of the integrated sensing and communication (ISAC) waveform is critical for addressing the performance-complexity trade-off in Terahertz (THz) band uncrewed aerial vehicle (UAV) scenarios. This study compares six ISAC waveforms, namely orthogonal frequency division multiplexing (OFDM), discrete Fourier transform spread OFDM (DFT-s-OFDM), time spread OFDM (TS-OFDM), orthogonal time frequency space (OTFS) modulation, orthogonal delay-Doppler division multiplexing (ODDM), and affine frequency division multiplexing (AFDM) for THz UAV ISAC systems. Evaluated under common channel, hardware, and receiver models at equal bandwidth, frame duration, and average radiated power, the waveforms deliver similar rates per data symbol when a dominant path is present. In dispersive channels wi",
+      "score": 0
+    },
+    {
+      "title": "Efficient L2-Optimal Tension Distribution in Planar Translational Cable Driven Parallel Robots With 2 Degrees of Redundancy",
+      "url": "http://ieeexplore.ieee.org/document/11839618",
+      "source": "IEEE RA-L TOC",
+      "track": "control-robotics",
+      "published": "WED, 09 DEC 2026 01:08:00 -0400",
+      "summary": "Cable Driven Parallel Robots (CDPRs) are frequently used in transportation, construction, and physical human-robot-interaction (pHRI) due to their extensive workspace, high load capacity, and low mechanical impedance. However, their unilateral actuation and redundancy pose significant challenges in designing force distribution algorithms that are both fast (computationally light) and efficient (satisfying some optimality criterion). This letter presents the first direct method for L2-optimal force distribution under lower and upper cable-tension bounds in translational cable driven parallel robots with two degrees of redundancy. On 29.4 million test points, the proposed method reduced the median execution time by factors of 58.3 and 10.5 relative to constrained quadratic programming and a ",
+      "score": 3
+    },
+    {
+      "title": "IEEE Control Systems Society Publication Information",
+      "url": "http://ieeexplore.ieee.org/document/11828897",
+      "source": "IEEE TAC TOC",
+      "track": "control-robotics",
+      "published": "FRI, 04 DEC 2026 01:13:55 -0400",
+      "summary": "null",
+      "score": 3
+    },
+    {
+      "title": "Kernel-Based Learning of Stable Nonlinear Systems",
+      "url": "http://ieeexplore.ieee.org/document/11606393",
+      "source": "IEEE TAC TOC",
+      "track": "control-robotics",
+      "published": "MON, 13 JUL 2026 09:18:09 -0400",
+      "summary": "Learning models of dynamical systems characterized by specific stability properties is of crucial importance in applications. Existing results mainly focus on linear systems or some limited classes of nonlinear systems and stability notions, and the general problem is still open. This article proposes a kernel-based nonlinear identification procedure to directly and systematically learn stable nonlinear discrete-time systems. The proposed method can be used to enforce, on the learned model, bounded-input-bounded-state stability, the asymptotic gain property, input-to-state stability, and their incremental counterparts. To this aim, we build on the reproducing kernel theory and the regularized least squares method, which are suitably enhanced to handle stability constraints in the kernel pr",
+      "score": 3
+    },
+    {
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "url": "https://arxiv.org/abs/2612.29337v1",
+      "source": "arXiv cs.RO",
+      "track": "control-robotics",
+      "published": "2026-12-17T18:32:06Z",
+      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting pol",
+      "score": 3
+    },
+    {
+      "title": "MILAN-VO: Map-in-the-Loop Anchor Mining for Visual Odometry",
+      "url": "http://ieeexplore.ieee.org/document/11839640",
+      "source": "IEEE RA-L TOC",
+      "track": "control-robotics",
+      "published": "THU, 10 DEC 2026 09:15:49 -0400",
+      "summary": "The selection of keypoint locations has a significant impact on the performance of visual odometry (VO). Existing methods mostly compute keypoint locations based only on the visual saliency of a single-frame image, without considering the spatiotemporal stability of the keypoints. As a result, tracking becomes unreliable and pose estimation degrades under challenging conditions such as dramatic illumination changes, local object dynamics, and high-frequency repetitive textures. To address this problem, we propose MILAN-VO, a map-in-the-loop anchor selection method. It mines anchors, namely reliable keypoints that are both visually salient and spatiotemporally stable, under the guidance of the dynamically updated map. The core of MILAN-VO is AnchorNet, which fuses the attributes of projecte",
+      "score": 3
+    },
+    {
+      "title": "Readiness Barrier Functions: Forward-Invariant Control Authority for Overactuated Multirotor Allocation",
+      "url": "http://ieeexplore.ieee.org/document/11839564",
+      "source": "IEEE RA-L TOC",
+      "track": "control-robotics",
+      "published": "WED, 09 DEC 2026 01:07:59 -0400",
+      "summary": "Allocators that greedily maximize a readiness metric over the actuator fiber bundle of an overactuated multirotor jump between disconnected optimal strata, demanding actuator rates no motor can deliver; effort-minimizing allocators are continuous but cannot keep wrench-rate authority above any certified level. We reconcile the two by treating authority as a forward-invariant quantity: a control barrier function on the log-determinant of the drag-aware authority co-metric, enforced at torque level by a quadratic program in the allocation null space. A single design inequality makes the certified set compact and strictly interior to the actuator box; the readiness cost of a rotor deactivation is $\\ln (n/(n{-}m))$ for symmetric designs. An alignment ratio states when tracking stays exact, oth",
+      "score": 3
+    },
+    {
+      "title": "Robot learning: From the decade of action to the decade of interaction",
+      "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aej9312?af=R",
+      "source": "Science Robotics",
+      "track": "control-robotics",
+      "published": "2026-12-09T08:00:00Z",
+      "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+      "score": 3
+    },
+    {
+      "title": "Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning",
+      "url": "http://ieeexplore.ieee.org/document/11832221",
+      "source": "IEEE RA-L TOC",
+      "track": "control-robotics",
+      "published": "MON, 07 DEC 2026 09:16:16 -0400",
+      "summary": "In endovascular surgery, endovascular interventionists push a thin tube called a catheter, guided by a thin wire to a treatment site inside the patient's blood vessels to treat various conditions such as blood clots, aneurysms, and malformations. Robotic guidewires can enhance maneuverability but are difficult to model and control. Autonomous soft robotic guidewire navigation has the potential to overcome these challenges, increasing the precision and safety of endovascular navigation. As a first step, we establish a large-scale, 2D-projected environment for autonomous navigation. In other surgical domains, end-to-end imitation learning has shown promising results. Thus, we develop a transformer-based imitation learning framework with goal conditioning, relative action outputs, and automat",
+      "score": 3
+    },
+    {
+      "title": "Beyond single metrics: Toward multidimensional mobility in wearable robotics",
+      "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aeh6743?af=R",
+      "source": "Science Robotics",
+      "track": "control-robotics",
+      "published": "2026-12-02T08:00:00Z",
+      "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+      "score": 0
+    },
+    {
+      "title": "Efficient sampling-based kinodynamic planning: Emerging opportunities for robotics",
+      "url": "https://www.science.org/doi/abs/10.1126/scirobotics.ael2794?af=R",
+      "source": "Science Robotics",
+      "track": "control-robotics",
+      "published": "2026-12-09T08:00:00Z",
+      "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+      "score": 0
+    },
+    {
+      "title": "Transformative perception: Robotic interaction with liquid and granular materials with evolving properties",
+      "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aek1820?af=R",
+      "source": "Science Robotics",
+      "track": "control-robotics",
+      "published": "2026-12-09T08:00:00Z",
+      "summary": "Science Robotics, Volume 11, Issue 121, December 2026.",
+      "score": 0
+    },
+    {
+      "title": "Comparison of existing methods to derive phytoplankton cell diameter from flow cytometry and ways for improvements",
+      "url": "https://opg.optica.org/abstract.cfm?URI=oe-34-26-50109",
+      "source": "Optics Express",
+      "track": "photonics",
+      "published": "2026-12-28",
+      "summary": "Lucile Duforêt-Gaurier, Clémentine Gallot, Daniel Schaffer Ferreira Jorge, Gérald Grégori, Mélilotus Thyssen Measuring pico- and nanophytoplankton sizes accurately remains challenging. While flow cytometry is widely used to infer cell size from ... [Opt. Express 34, 50109-50130 (2026)]",
+      "score": 0
+    },
+    {
+      "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
+      "url": "https://arxiv.org/abs/2612.28415v1",
+      "source": "arXiv physics.optics",
+      "track": "photonics",
+      "published": "2026-12-17T11:11:28Z",
+      "summary": "Fourier ptychography microscopy (FPM) enables high-resolution imaging across large fields of view by adapting a conventional microscope's illumination hardware to provide multi-angle illumination. Using PyTorch, we simulate both conventional FPM and polarisation-sensitive FPM (PS-FPM) to image isotropic and anisotropic biological specimens. We enhance the investigation of specimens exhibiting anisotropic properties, such as birefringence, retardance and slow-axis orientation. We additionally improve PS-FPM using open-source simulations and reconstruction algorithms. Subsequently, we present and experimentally validate open-source (Python) software for both FPM (isotropic) and PS-FPM. We combine embedded pupil function recovery with data-driven calibration of illumination geometry and lens ",
+      "score": 0
+    },
+    {
+      "title": "Phase-Gated Parallel Valley Excitation and Coherent Absorption Switching via Quantum Interference",
+      "url": "https://arxiv.org/abs/2612.28581v1",
+      "source": "arXiv physics.optics",
+      "track": "photonics",
+      "published": "2026-12-17T12:55:08Z",
+      "summary": "All-optical control of valley degrees of freedom offers a promising route to petahertz-speed information processing. We reveal that the optical phase governing one- and two-photon quantum interference simultaneously gates the optical coherent absorption and the valley polarization. This enables coherent fan-out of information from the optical phase to two degrees of freedom---the optical amplitude and the valley polarization. The coupled light--valley switching decouples the $K$ and $K^{\\prime}$ valleys, so that two counter-rotating bichromatic fields can address them separately and form two parallel, crosstalk-free channels. These two bit channels are intrinsically integrated in a shared atomic-scale monolayer without device-by-device stacking, relaxing the spatial-footprint constraint of",
+      "score": 0
+    },
+    {
+      "title": "Coherent-core simulation of interacting fermionic dynamics",
+      "url": "https://arxiv.org/abs/2612.29058v1",
+      "source": "arXiv cond-mat.mtrl-sci",
+      "track": "materials-mechanical",
+      "published": "2026-12-17T16:18:58Z",
+      "summary": "We use our coherent-core simulation (CCS) framework to simulate the dynamics of one- and two-dimensional Fermi-Hubbard models studied on IBM and Google's Willow quantum processors, respectively, with up to 120 qubits. Rather than evolving the entire lattice, we exploit its geometry and the conservation of particle number to perform calculations on different coherent subsystems and combine their predictions to account for correlations between them. For the 120-mode chain, we calculate all one- and two-mode occupation correlators in approximately 4.97-6.56 seconds on a laptop GPU, over 5400 and 490 times faster than matrix product operator and temporal matrix product state simulations, respectively, and 25-33 times faster than the reported IBM quantum device execution time. For the two-dimen",
+      "score": 0
+    },
+    {
+      "title": "Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms",
+      "url": "https://arxiv.org/abs/2612.29094v1",
+      "source": "arXiv cond-mat.mtrl-sci",
+      "track": "materials-mechanical",
+      "published": "2026-12-17T16:39:22Z",
+      "summary": "Chiral mechanical systems offer opportunities to control elastic waves in architected materials, yet the mechanisms linking microscale interactions to macroscopic chirality and dynamics remain insufficiently understood. Here, a higher-order micromorphic continuum framework is developed for wave propagation in one-dimensional chiral beams with granular microstructure. A granular micromechanics approach (GMA) connects grain-scale interactions to macroscopic responses. The granular motif intrinsically couples axial stretch, shear deformation, and micro-rotations, generating non-classical transverse motions under purely extensional loading. Homogenization yields a one-dimensional micromorphic medium of degree one, introducing microstructural degrees of freedom beyond classical kinematics while",
+      "score": 0
+    },
+    {
+      "title": "Topological magnetization and the energetics of spin skyrmions in moiré Chern bands",
+      "url": "https://arxiv.org/abs/2612.29097v1",
+      "source": "arXiv cond-mat.mtrl-sci",
+      "track": "materials-mechanical",
+      "published": "2026-12-17T16:39:31Z",
+      "summary": "Charge can be added to a ferromagnetic Chern insulator either by doping the Chern bands directly or by forming skyrmionic spin textures. For small doping, the energies $E_\\pm = 4πρ_s \\mp \\mathcal{M}_T$ of large skyrmions and antiskyrmions are governed by the spin stiffness $ρ_s$ and a second contribution, which is odd in the winding number with a coefficient $\\mathcal{M}_T$ we call topological magnetization. It is related to, but distinct from, the orbital magnetization of the Chern bands. We develop efficient methods to compute both quantities within a Hartree-Fock calculation. As a concrete example, we study twisted monolayer-bilayer graphene in a displacement field, where a quantum anomalous Hall state with Chern number $|C|=2$ has recently been reported, and thus skyrmions carry charge",
+      "score": 0
+    }
+  ]
+}

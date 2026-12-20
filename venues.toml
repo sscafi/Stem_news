@@ -1,0 +1,206 @@
+# Conference and journal venues that do not have a useful daily RSS.
+# Scan the homepages in the month listed. Add a keep-card if a paper hits your stack.
+# Typical months are northern-hemisphere defaults; check the homepage each year.
+
+[[venue]]
+name = "NDSS"
+field = "security"
+month = 2
+home = "https://www.ndss-symposium.org/"
+why = "Network and distributed system security, often cloud and protocol work."
+
+[[venue]]
+name = "IEEE S&P (Oakland)"
+field = "security"
+month = 5
+home = "https://www.ieee-security.org/TC/SP-Index.html"
+why = "Top-tier security science. Read accepted papers, not the keynote recap."
+
+[[venue]]
+name = "USENIX Security"
+field = "security"
+month = 8
+home = "https://www.usenix.org/conferences/byname/108"
+why = "Open-access proceedings. Strong on systems, malware, and measurement."
+
+[[venue]]
+name = "ACM CCS"
+field = "security"
+month = 11
+home = "https://www.sigsac.org/ccs.html"
+why = "Broad top-tier security. Crypto + systems + privacy."
+
+[[venue]]
+name = "WOOT"
+field = "security"
+month = 8
+home = "https://www.usenix.org/conferences/byname/128"
+why = "Offensive techniques with enough detail to learn from."
+
+[[venue]]
+name = "CHES"
+field = "hardware-re"
+month = 9
+home = "https://ches.iacr.org/"
+why = "Crypto in silicon, side channels, fault injection."
+
+[[venue]]
+name = "hardwear.io"
+field = "hardware-re"
+month = 10
+home = "https://hardwear.io/"
+why = "Board- and chip-level talks closest to your wire-on-the-board goal."
+
+[[venue]]
+name = "Recon"
+field = "hardware-re"
+month = 6
+home = "https://recon.cx/"
+why = "Reverse engineering culture: binaries, firmware, weird architectures."
+
+[[venue]]
+name = "Black Hat USA / DEF CON"
+field = "security"
+month = 8
+home = "https://www.blackhat.com/"
+why = "Technique talks. Treat as demos, then backtrack to the paper or the primitive."
+
+[[venue]]
+name = "ICLR"
+field = "scientific-ai"
+month = 5
+home = "https://iclr.cc/"
+why = "Learning research. Filter for theory, science, and mechanisms — skip leaderboard noise."
+
+[[venue]]
+name = "ICML"
+field = "scientific-ai"
+month = 7
+home = "https://icml.cc/"
+why = "Same filter as ICLR."
+
+[[venue]]
+name = "COLT"
+field = "scientific-ai"
+month = 6
+home = "https://learningtheory.org/"
+why = "Computational learning theory. This is the 'does not expire' track."
+
+[[venue]]
+name = "TMLR"
+field = "scientific-ai"
+month = 0
+home = "https://www.jmlr.org/tmlr/"
+why = "Rolling ML journal. OpenReview reviews. Complements JMLR; skip leaderboard clones."
+
+[[venue]]
+name = "NeurIPS"
+field = "scientific-ai"
+month = 12
+home = "https://neurips.cc/"
+why = "Huge. Use the 'why it matters to chip/firmware/cloud/control' test or skip."
+
+[[venue]]
+name = "ISSCC"
+field = "ee-semiconductors"
+month = 2
+home = "https://sscs.ieee.org/conferences/isscc"
+why = "Solid-state circuits: what silicon actually shipped this year."
+
+[[venue]]
+name = "VLSI Symposium"
+field = "ee-semiconductors"
+month = 6
+home = "https://www.vlsisymposium.org/"
+why = "Devices and circuits between ISSCC and IEDM."
+
+[[venue]]
+name = "DAC"
+field = "ee-semiconductors"
+month = 6
+home = "https://www.dac.com/"
+why = "CAD, EDA, hardware security adjacent."
+
+[[venue]]
+name = "IEDM"
+field = "ee-semiconductors"
+month = 12
+home = "https://www.ieee-iedm.org/"
+why = "Device physics and process. Read this when materials or nodes move."
+
+[[venue]]
+name = "DATE"
+field = "ee-semiconductors"
+month = 3
+home = "https://www.date-conference.com/"
+why = "Design, automation, test — including hardware security."
+
+[[venue]]
+name = "ISCA / MICRO / ASPLOS / HPCA"
+field = "hardware-re"
+month = 6
+home = "https://iscaconf.org/"
+why = "Computer architecture. Microarchitecture attacks live here as much as at S&P."
+
+[[venue]]
+name = "ICRA"
+field = "control-robotics"
+month = 5
+home = "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra"
+why = "Robotics systems. Watch for control + perception + hardware."
+
+[[venue]]
+name = "RSS"
+field = "control-robotics"
+month = 6
+home = "https://www.roboticsconference.org/"
+why = "Selective robotics science."
+
+[[venue]]
+name = "IROS"
+field = "control-robotics"
+month = 10
+home = "https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros"
+why = "Broader robotics. Alert-scan titles only."
+
+[[venue]]
+name = "CDC"
+field = "control-robotics"
+month = 12
+home = "https://css.ieee.org/cdc"
+why = "Control theory. Lyapunov, MPC, estimation."
+
+[[venue]]
+name = "ACC"
+field = "control-robotics"
+month = 7
+home = "https://css.ieee.org/acc"
+why = "American Control Conference. More applied than CDC."
+
+[[venue]]
+name = "CLEO"
+field = "photonics"
+month = 5
+home = "https://www.cleoconference.org/"
+why = "Lasers and electro-optics."
+
+[[venue]]
+name = "OFC"
+field = "photonics"
+month = 3
+home = "https://www.ofcconference.org/"
+why = "Optical fiber communication — interconnects and datacenter photonics."
+
+[[venue]]
+name = "NANOG"
+field = "networking"
+month = 0
+home = "https://www.nanog.org/"
+why = "Operator talks, three times a year. Better networking intuition than a cert dump."
+
+[[venue]]
+name = "IETF"
+field = "networking"
+month = 0
+home = "https://www.ietf.org/meeting/"
+why = "Where protocols actually change. Pair with CCNA labs."

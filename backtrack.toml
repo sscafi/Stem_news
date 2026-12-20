@@ -1,0 +1,220 @@
+# When a paper uses a word you cannot define in one sentence, look it up here.
+# Study the missing object only. This is a map, not a course list.
+# Add nodes as you hit new gaps: that is the shop growing.
+
+[[node]]
+term = "maxwell"
+aliases = ["maxwell's equations", "faraday", "ampere-maxwell", "displacement current"]
+field = "ee-semiconductors"
+unlocks = ["RF", "EMI", "SI/PI", "antennas", "photonics at the field level"]
+start = "div, grad, curl, Stokes, and what a changing B field does to a loop of copper on a board."
+
+[[node]]
+term = "fourier"
+aliases = ["dft", "fft", "spectrum", "frequency domain"]
+field = "ee-semiconductors"
+unlocks = ["SDR", "EMI debugging", "sampling", "side-channel traces"]
+start = "You already have this. Apply it to a captured UART/SPI trace and to a current waveform."
+
+[[node]]
+term = "laplace"
+aliases = ["s-domain", "transfer function", "pole", "zero"]
+field = "control-robotics"
+unlocks = ["analog filters", "control loops", "stability margins"]
+start = "You already have this. Connect poles to 'does this motor loop ring?'"
+
+[[node]]
+term = "sampling"
+aliases = ["nyquist", "aliasing", "adc"]
+field = "ee-semiconductors"
+unlocks = ["scope use", "SDR", "digital control"]
+start = "If you sample slower than twice the highest frequency in the signal, the extra frequency impersonates a lower one."
+
+[[node]]
+term = "impedance"
+aliases = ["smith chart", "s-parameter", "return loss", "vswr"]
+field = "ee-semiconductors"
+unlocks = ["RF", "high-speed digital", "power integrity"]
+start = "Voltage over current at a frequency. A trace is a transmission line once its length is a noticeable fraction of a wavelength."
+
+[[node]]
+term = "mosfet"
+aliases = ["cmos", "threshold voltage", "channel", "finfet", "gaa"]
+field = "ee-semiconductors"
+unlocks = ["digital VLSI", "analog IC", "power electronics"]
+start = "A voltage-controlled switch/current source. CMOS is complementary NMOS+PMOS so idle digital logic draws almost no DC current."
+
+[[node]]
+term = "pde"
+aliases = ["partial differential", "poisson", "heat equation", "wave equation"]
+field = "scientific-ai"
+unlocks = ["EM simulation", "device physics", "scientific ML / PINNs"]
+start = "An equation that relates rates of change in more than one variable (space and time). Maxwell is a PDE system."
+
+[[node]]
+term = "lyapunov"
+aliases = ["stability", "region of attraction"]
+field = "control-robotics"
+unlocks = ["nonlinear control", "safe RL", "robotics proofs"]
+start = "A function that decreases along trajectories, used as a proof that the system settles instead of blowing up."
+
+[[node]]
+term = "kalman"
+aliases = ["lqg", "observer", "state estimation"]
+field = "control-robotics"
+unlocks = ["sensor fusion", "IMU", "SLAM-adjacent"]
+start = "Optimal estimator for a linear system with Gaussian noise. Predict, then correct with the measurement."
+
+[[node]]
+term = "mpc"
+aliases = ["model predictive control", "receding horizon"]
+field = "control-robotics"
+unlocks = ["constrained robots", "process control"]
+start = "At each step, optimize a short future, apply the first input, repeat. Constraints are the point."
+
+[[node]]
+term = "pac"
+aliases = ["vc dimension", "rademacher", "uniform convergence", "pac-bayes"]
+field = "scientific-ai"
+unlocks = ["learning theory", "generalization papers"]
+start = "Probably Approximately Correct: with high probability, the learned rule is close to the best in the class. Sample size vs class complexity."
+
+[[node]]
+term = "convex"
+aliases = ["lagrange multiplier", "kkt", "duality", "subgradient"]
+field = "scientific-ai"
+unlocks = ["optimization papers", "SVM-era ML", "resource allocation"]
+start = "Local minimum is global. If a paper says nonconvex, they gave up on that guarantee."
+
+[[node]]
+term = "information-theory"
+aliases = ["kl", "mutual information", "entropy", "channel capacity"]
+field = "scientific-ai"
+unlocks = ["compression", "generalization bounds", "comms"]
+start = "You already have this. Re-read KL and mutual information when an ML paper waves them as magic."
+
+[[node]]
+term = "backprop"
+aliases = ["autodiff", "computational graph", "jacobian"]
+field = "scientific-ai"
+unlocks = ["reading optimizer papers", "implementing from a paper"]
+start = "Chain rule on a graph. You have trained models; make sure you can write the scalar-loss gradient for a tiny net without a framework."
+
+[[node]]
+term = "transformer"
+aliases = ["attention", "self-attention", "kv cache"]
+field = "scientific-ai"
+unlocks = ["2026 machinery", "long-context papers"]
+start = "Need-to-know machinery, not a weekly news item. Attention is a data-dependent weighted average of values."
+
+[[node]]
+term = "diffusion"
+aliases = ["score matching", "ddpm", "flow matching"]
+field = "scientific-ai"
+unlocks = ["generative modeling papers"]
+start = "Learn a vector field that denoises. Need-to-know, not a new-model chase."
+
+[[node]]
+term = "causal"
+aliases = ["do-calculus", "confounder", "instrumental variable", "dag"]
+field = "scientific-ai"
+unlocks = ["scientific ML", "policy papers that are not just prediction"]
+start = "Prediction is P(Y|X). Causation is P(Y|do(X)). Graphs encode what you may not adjust for."
+
+[[node]]
+term = "jtag"
+aliases = ["swd", "boundary scan", "dap", "arm debug"]
+field = "hardware-re"
+unlocks = ["halt CPU", "dump flash", "patch firmware"]
+start = "A debug port with clock + data that can control the CPU and memories. SWD is ARM's 2-wire version."
+
+[[node]]
+term = "uart"
+aliases = ["ttl serial", "console", "115200"]
+field = "hardware-re"
+unlocks = ["boot logs", "unauthenticated shells on IoT"]
+start = "Async serial: TX, RX, GND, agreed baud. Often the first wire you solder."
+
+[[node]]
+term = "spi"
+aliases = ["flash dump", "nor flash", "soic clip"]
+field = "hardware-re"
+unlocks = ["off-chip firmware acquisition"]
+start = "Clocked serial with chip-select. External flash is often SPI; clip it, dump it, open it in Ghidra."
+
+[[node]]
+term = "i2c"
+aliases = ["smbus", "twi"]
+field = "hardware-re"
+unlocks = ["sensors", "pmic", "eeprom"]
+start = "Two-wire open-drain bus, addresses on the wire. Good for sniffing configs, weaker for bulk firmware."
+
+[[node]]
+term = "arm-exception-levels"
+aliases = ["el3", "trustzone", "secure world", "tee"]
+field = "hardware-re"
+unlocks = ["phone/SoC firmware", "secure boot"]
+start = "CPU privilege rings for ARM. EL3 is the monitor. TrustZone splits secure vs normal world."
+
+[[node]]
+term = "side-channel"
+aliases = ["dpa", "cpa", "em emanation", "timing attack"]
+field = "hardware-re"
+unlocks = ["breaking crypto on chips that 'do it in hardware'"]
+start = "The chip leaks through time, power, or EM. You measure the physics, not the API."
+
+[[node]]
+term = "fault-injection"
+aliases = ["glitch", "voltage glitch", "laser fault"]
+field = "hardware-re"
+unlocks = ["skipping secure-boot checks"]
+start = "Briefly starve or upset the chip so it takes a wrong branch. Ethics: only on hardware you own, in a lab."
+
+[[node]]
+term = "calling-convention"
+aliases = ["abi", "stack frame", "prologue"]
+field = "hardware-re"
+unlocks = ["Ghidra on any ISA"]
+start = "Who puts arguments in which registers or stack slots, and who cleans up. Assembly makes sense after this."
+
+[[node]]
+term = "iam"
+aliases = ["policy", "role", "sts", "assume-role", "service control policy"]
+field = "cloud"
+unlocks = ["real cloud security, not SC-900 slides"]
+start = "Every cloud permission is a principal, an action, a resource, a condition. Draw the trust boundary."
+
+[[node]]
+term = "vpc"
+aliases = ["subnet", "nacl", "security group", "tgw", "peering"]
+field = "cloud"
+unlocks = ["network isolation in AWS"]
+start = "Your private IP space in the cloud. Security groups are stateful instance firewalls; NACLs are stateless subnet ACLs."
+
+[[node]]
+term = "confidential-compute"
+aliases = ["sgx", "sev", "tdx", "nitro enclave"]
+field = "cloud"
+unlocks = ["isolation papers, attested workloads"]
+start = "Encrypt memory so the hypervisor host is not in the trust set. Attestation proves what code is inside."
+
+[[node]]
+term = "bgp"
+aliases = ["as", "prefix", "rpki"]
+field = "networking"
+unlocks = ["how the internet actually routes"]
+start = "Path-vector routing between autonomous systems. Trust and hijacks live here."
+
+[[node]]
+term = "tcp"
+aliases = ["congestion control", "handshake", "flow control"]
+field = "networking"
+unlocks = ["wireshark that is not just 'follow stream'"]
+start = "You have used Wireshark. Make the state machine and congestion window something you can draw."
+
+[[node]]
+term = "photonic-integrated-circuit"
+aliases = ["pic", "silicon photonics", "mzi", "ring resonator"]
+field = "photonics"
+unlocks = ["optical IO", "lidar on chip"]
+start = "Waveguides on a chip instead of traces. Index contrast confines light the way a trace confines current — except it does not."
